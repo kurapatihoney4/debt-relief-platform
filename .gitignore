@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+backend/.env
+backend/debt_relief.db
+
+# Node
+node_modules/
+frontend/.env
+frontend/dist/
+
+# Editor
+.vscode/
+.DS_Store
